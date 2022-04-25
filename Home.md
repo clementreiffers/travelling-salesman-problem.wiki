@@ -15,6 +15,6 @@ In the staging branch create a pull request to the main. Some tests will be done
 | branch      | Description |
 | ----------- | ----------- |
 | main        | main branch |
-| staging     | verification code branch|
+| staging     | verification code branch (before merge to main)|
 | develop     | develop branch|
-| ...         | branches derived from develop |
+| ...         | develop branches derived from develop|
